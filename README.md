@@ -21,15 +21,19 @@ base de dados central. Permite acompanhar propostas em tempo real por nível de 
 ---
 
 ## 🏗️ Arquitetura
-├── frontend/          # React — interface de gestão de propostas
-│   ├── components/    # Tabelas, filtros, modais por aba
-│   ├── pages/         # Propostas, Vistorias, Dashboard
-│   └── services/      # Integração com API Flask
-├── backend/           # Flask — API REST
-│   ├── routes/        # Endpoints por módulo
-│   ├── models/        # Mapeamento SQL Server
-│   └── services/      # Regras de negócio
-└── database/          # SQL Server — esquema e migrations
+
+**Frontend (React)**
+- `components/` — Tabelas, filtros, modais por aba
+- `pages/` — Propostas, Vistorias, Dashboard
+- `services/` — Integração com API Flask
+
+**Backend (Flask)**
+- `routes/` — Endpoints por módulo
+- `models/` — Mapeamento SQL Server
+- `services/` — Regras de negócio
+
+**Database**
+- `database/` — SQL Server, esquema e migrations
 
 ---
 
